@@ -42,6 +42,15 @@
     <com.android.settings.preferences.SystemSettingSwitchPreference
         android:key="pie_clock" android:title="@string/rising_pie_clock"
         android:defaultValue="true" android:dependency="pie_controls" />
+    <com.android.settings.preferences.SystemSettingSwitchPreference
+        android:key="pie_clock_pill" android:title="@string/rising_pie_clock_pill"
+        android:summary="@string/rising_pie_clock_pill_summary"
+        android:defaultValue="false" android:dependency="pie_clock" />
+    <com.android.settings.preferences.SystemSettingSeekBarPreference
+        android:key="pie_ring_spacing" android:title="@string/rising_pie_ring_spacing"
+        android:summary="@string/rising_pie_ring_spacing_summary"
+        android:defaultValue="0" android:max="12" settings:min="0" settings:interval="1"
+        settings:units="dp" android:dependency="pie_controls" />
     <com.android.settings.preferences.SystemSettingSeekBarPreference
         android:key="pie_size" android:title="@string/rising_pie_size"
         android:defaultValue="100" android:max="150" settings:min="60" settings:interval="5"
