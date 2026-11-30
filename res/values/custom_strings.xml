@@ -355,6 +355,8 @@
     <string name="global_actions_use_compose_dialog_summary">Use the new power menu with a customizable, draggable tile layout. Disable to use the classic power menu.</string>
     <string name="global_actions_advanced_reboot_title">Enable Advanced Reboot</string>
     <string name="global_actions_advanced_reboot_summary">Unlocks a new dialog that allows advanced rebooting</string>
+    <string name="advanced_reboot_on_lockscreen_title">Advanced reboot on lock screen</string>
+    <string name="advanced_reboot_on_lockscreen_summary">Allow advanced reboot options while the device is locked</string>
 
     <!-- App Lock settings -->
     <string name="app_lock_summary">Protect apps using your device credential</string>
